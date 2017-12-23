@@ -30,3 +30,6 @@ step | input | output
 6. on rejection | | go to step 3
 7. on approval | | workflow complete
 
+
+### Reporting
+To be flushed out after the POC.
