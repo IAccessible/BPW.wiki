@@ -22,8 +22,7 @@ This is an evolving doc that we update as we discuss phase 1 more.
 
 ### Workflow for chapter
 step | input | output
----- | ----- | ------
-Scan | physical book| PDF 
+1. Scan | physical book| PDF 
 2. Initiate OCR | PDF | Word Doc
 3. Proof read | OCR word doc | edited version of the word doc
 4. QA1 | edited word doc | approve or reject decision along with word doc with track changes.
