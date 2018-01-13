@@ -31,7 +31,7 @@ step | input | output
 
 
 ### API specs
-1. The API specs for the create book workflow are in [[book-api]](files/book-api.xlsx "book-api") .
+1. The API specs for the create book workflow are in [book-api.xlsx](/files/book-api.xlsx "book-api") .
 
 ### Reporting
 To be flushed out after the POC.
