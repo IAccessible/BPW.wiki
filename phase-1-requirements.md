@@ -30,5 +30,8 @@ step | input | output
 4. QA1 fixes errors not picked up by proof reader | edited word doc | refined edited doctrack changes.
 
 
+### API specs
+1. The API specs for the create book workflow are in [book-api ](files/book-api.xlsx "book-api") .
+
 ### Reporting
 To be flushed out after the POC.
