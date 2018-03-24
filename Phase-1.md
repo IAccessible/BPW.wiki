@@ -1,5 +1,6 @@
 ## Introduction
-This page links to [[phase 1 requirements]] and defines the objectives for the current [[phase 1 POC]].  
+This page links to [[phase 1 requirements]] and the [[phase-1-use-cases]] pages.
+It also defines the objectives for the current [[phase 1 POC]].  
 The following are the objectives of the POC for phase 1:  
 1. Select the tool/platform for the product and proove that it will support the requirements, including the workflow quirks.
 2. Take decisions on architecture like where to store content, what format the content should be etc.

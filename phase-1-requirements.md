@@ -1,5 +1,5 @@
 ## Introduction
-This is an evolving doc that we update as we discuss phase 1 more. 
+This is an evolving doc that we update as we discuss phase 1 more. The [[phase-1-use-cases]] page details some of the below requirements and there is significant overlap here.
 
 ### High level items
 * There can be several user roles in the application
