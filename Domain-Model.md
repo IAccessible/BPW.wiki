@@ -98,7 +98,7 @@ _Any change in quota limit need to be captured as history_
 
 _Any change in quota limit need to be captured as history_
 
-## Project Entites
+## Project Entities
 
 ### Project
 * id
