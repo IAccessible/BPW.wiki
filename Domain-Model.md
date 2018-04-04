@@ -1,4 +1,5 @@
-# Entities
+Please find review comments at [[domain-model-review-comments]]
+## Entities
 All master entities will have following common fields
 * Created By
 * Created Date
