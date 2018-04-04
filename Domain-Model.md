@@ -130,10 +130,15 @@ _Any change in quota limit need to be captured as history_
 * file url
 
 ### Volunteer (One to One entity with User)
-* id
 * user id
 * org id
 * is paid
 * pages processed as proof reader 1
 * pages processed as proof reader 2
 * pages processed as compiler
+
+### Volunteer Sub Project
+* user id
+* org id
+* project id (not normalised table design but thats fine)
+* sub project id
