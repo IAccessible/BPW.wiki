@@ -6,9 +6,8 @@
  - proof reader 1, proof reader 2 and compiler are all roles by themselves. 
  - One user can have one or more roles from the list of all roles. None of the roles are cumulative. This removes the need for one user to be limited to one organization.
  - The same user can have different roles in different organizations.
-2. In the Permission entity, instead of URL, store the orgId as the foreign key.
- - Instead of the UserRole entity, create UserPermission to limit it to the organization.
- - User and role will never be directly related -- only via permission.
+2. In the Role entity, also store the orgId as a foreign key. A new set of these entries will be created every time a new organization is created. This will give us the flexibility of having different roles for different organizations, if we need it in the future.
+3. The same thing will happen for permissions. a new set of permission rows will be created when a new organization is created.
 3. Reseller and Organization entities should be merged.  All organizations are first class citizens of the system. The reselling of quota should simply reduce the seller's quota and increase the beneficiary organization's quota. We'll need to keep a trail of this transaction somehow but other than that, this is much simpler.
 4. The contact person details in the organization should be just a userId foreign key. Move all the person attributes to the user entity
 5. I don't understand the multitenancy attribute "code".
