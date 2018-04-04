@@ -51,18 +51,6 @@ _Same volunteer can be Proof Reader 1 for project A where as he can be Compiler 
 * address
 * active
 
-### Organisation
-
-* id
-* reseller id
-* name
-* code (multi tenancy attribute)
-* contact person name
-* mobile
-* email
-* address
-* active
-
 ### Reseller Usage Plan
 
 * id
@@ -79,6 +67,18 @@ _Same volunteer can be Proof Reader 1 for project A where as he can be Compiler 
 * current usage
 
 _Any change in quota limit need to be captured as history_
+
+### Organisation
+
+* id
+* reseller id
+* name
+* code (multi tenancy attribute)
+* contact person name
+* mobile
+* email
+* address
+* active
 
 ### Organisation Usage Plan
 
@@ -99,6 +99,7 @@ _Any change in quota limit need to be captured as history_
 _Any change in quota limit need to be captured as history_
 
 ## Project Entites
+
 ### Project
 * id
 * org id
@@ -113,6 +114,7 @@ _Any change in quota limit need to be captured as history_
 * id
 * project id
 * Optional Name
+* status
 
 ### Sub Project Files Unprocessed (Pdf and Image Documents)
 * id
